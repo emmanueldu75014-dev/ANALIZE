@@ -1,0 +1,39 @@
+# Dépôt privé : liste blanche.
+# Tout est exclu par défaut ; on n'ajoute que ce qui doit aller sur GitHub (et donc dans le cloud).
+# JAMAIS de secret ici : les clés restent dans .env (ordinateur) et dans l'environnement cloud.
+# Nouveau dossier à envoyer sur GitHub ? Ajoute une ligne « !/nom-du-dossier/ » ci-dessous.
+
+/*
+!/.gitignore
+!/CLAUDE.md
+!/requirements.txt
+!/.env.exemple
+!/.mcp.json
+!/.claude/
+!/docs/
+!/outils/
+!/kit-email/
+!/data/
+
+# dans .claude/ : les skills et les réglages partagés, jamais les réglages perso
+/.claude/*
+!/.claude/skills/
+!/.claude/settings.json
+
+# kit email : rendus et images régénérables par les scripts
+/kit-email/emails/**/*.png
+/kit-email/emails/**/*.html
+/kit-email/emails/**/klaviyo_state.json
+
+# secrets et fichiers système, au cas où (même dans un dossier autorisé)
+.env
+.env.*
+!.env.exemple
+!.env.example
+!.env.template
+*.pem
+*.key
+**/settings.local.json
+.DS_Store
+__pycache__/
+*.pyc

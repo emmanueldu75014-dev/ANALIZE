@@ -1,0 +1,70 @@
+{
+ "name": "<NOM DE LA MARQUE>",
+ "lang": "fr",
+ "site": "https://<votre-boutique>.com",
+ "sender_label": "<NOM DE LA MARQUE>",
+ "founder": "<Prénom>",
+ "colors": {
+  "dark": "#121212",
+  "black": "#000000",
+  "white": "#FFFFFF",
+  "light": "#F5F5F3",
+  "text": "#222222",
+  "muted": "#727272",
+  "line": "#E2DFD8",
+  "accent": "#C8A24A"
+ },
+ "fonts": {
+  "title": "Georgia, 'Times New Roman', serif",
+  "text": "Helvetica, Arial, sans-serif"
+ },
+ "logo_white": "assets/logo-white.png",
+ "logo_footer": "assets/logo-footer.png",
+ "links": {
+  "home": "https://<votre-boutique>.com/",
+  "best_sellers": "https://<votre-boutique>.com/collections/all",
+  "instagram": "https://www.instagram.com/<compte>/",
+  "contact": "https://<votre-boutique>.com/pages/contact",
+  "shipping": "https://<votre-boutique>.com/policies/shipping-policy"
+ },
+ "footer_columns": [
+  [
+   "Découvrir",
+   [
+    [
+     "Nouveautés",
+     "https://<votre-boutique>.com/collections/all"
+    ],
+    [
+     "Meilleures ventes",
+     "https://<votre-boutique>.com/collections/all"
+    ]
+   ]
+  ],
+  [
+   "Informations",
+   [
+    [
+     "Contact",
+     "https://<votre-boutique>.com/pages/contact"
+    ],
+    [
+     "Livraison",
+     "https://<votre-boutique>.com/policies/shipping-policy"
+    ]
+   ]
+  ]
+ ],
+ "footer_note": "<Livraison, retours, garantie : une ligne relue sur le site>",
+ "unsubscribe_text": "Vous ne souhaitez plus recevoir nos e-mails ?",
+ "cart_example": {
+  "title": "<Un produit réel>",
+  "image": "photos/demo-produit.jpg",
+  "price": "<prix>",
+  "url": "https://<votre-boutique>.com/products/<produit>"
+ },
+ "preview_first_name": "Camille",
+ "labels": {
+  "emails_dir": "emails"
+ }
+}
