@@ -1,6 +1,6 @@
 # UNIVERSKATANA — l'équipe d'agents Claude
 
-Dépôt privé de <PRÉNOM À REMPLIR>, fondateur d'UNIVERSKATANA (www.universkatana.fr, Shopify + Klaviyo).
+Dépôt privé d'Emmanuel, fondateur d'UNIVERSKATANA (www.universkatana.fr, Shopify + Klaviyo).
 Claude y travaille comme l'équipe interne de la boutique : un agent par métier, coordonnés par un Manager.
 **Parle-moi en français, en phrases courtes, sans jargon** (pas d'identifiants ni de noms de fichiers dans ce
 qui m'est destiné, sauf si je les demande).
